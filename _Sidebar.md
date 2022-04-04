@@ -2,6 +2,7 @@
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
+- [secondpage](https://github.com/adeyiwunmii/test-wiki/wiki/second-page)
 
 ### Modules
 
