@@ -34,4 +34,4 @@ Striing
 
 #### Defined in
 
-[preys/preys.controller.ts:10](https://github.com/adeyiwunmii/test-wiki/blob/8053ec1/src/preys/preys.controller.ts#L10)
+[preys/preys.controller.ts:10](https://github.com/adeyiwunmii/test-wiki/blob/07180f1/src/preys/preys.controller.ts#L10)

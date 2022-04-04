@@ -34,4 +34,4 @@ String
 
 #### Defined in
 
-[hackers/hackers.controller.ts:10](https://github.com/adeyiwunmii/test-wiki/blob/8053ec1/src/hackers/hackers.controller.ts#L10)
+[hackers/hackers.controller.ts:10](https://github.com/adeyiwunmii/test-wiki/blob/07180f1/src/hackers/hackers.controller.ts#L10)

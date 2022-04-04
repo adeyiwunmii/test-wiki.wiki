@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[app.controller.ts:6](https://github.com/adeyiwunmii/test-wiki/blob/8053ec1/src/app.controller.ts#L6)
+[app.controller.ts:6](https://github.com/adeyiwunmii/test-wiki/blob/07180f1/src/app.controller.ts#L6)
 
 ## Methods
 
@@ -44,4 +44,4 @@ Striing
 
 #### Defined in
 
-[app.controller.ts:13](https://github.com/adeyiwunmii/test-wiki/blob/8053ec1/src/app.controller.ts#L13)
+[app.controller.ts:13](https://github.com/adeyiwunmii/test-wiki/blob/07180f1/src/app.controller.ts#L13)
