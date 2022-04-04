@@ -44,4 +44,4 @@ string[] friend nams
 
 #### Defined in
 
-[friends/friends.controller.ts:13](https://github.com/adeyiwunmii/test-wiki/blob/0453a6f/src/friends/friends.controller.ts#L13)
+[friends/friends.controller.ts:13](https://github.com/adeyiwunmii/test-wiki/blob/42af914/src/friends/friends.controller.ts#L13)
